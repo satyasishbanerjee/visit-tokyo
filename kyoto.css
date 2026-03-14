@@ -1,0 +1,88 @@
+/* | Purpose                       | Color     |
+| ----------------------------- | --------- |
+| Hero title background         | `#2c3e5b` |
+| Hero subtitle                 | `#4f7a94` |
+| Activities section background | `#f0f4f2` |
+| Guide card background         | `#a8c7c9` |
+| Guide card shadow             | `#2c3e5b` |
+| Text dark                     | `#1f2d3a` | 
+hero section activites(flex) activity123 places(img) guide(flex)-pic
+*/
+* {
+    margin: 0px;
+}
+body {
+    color: #1f2d3a;
+    text-align: center;
+}
+.hero {
+     background-image: url("head.png");
+     background-size: cover;
+     background-position: center;
+     padding: 130px 20px;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+    
+}
+.title {
+    background-color:#2c3e5b ;
+    color: whitesmoke;
+    display: inline-block;
+    padding: 5px 20px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    
+}
+.subtitle {
+    background-color: rgba(3, 77, 3, 0.706) ;
+    color: whitesmoke;
+    display: inline-block;
+    max-width: 500px; 
+    padding: 5px 20px;
+    border-radius: 10px;
+}
+
+.section {
+    background-color:#f0f4f2 ;
+    padding: 20px 20px;
+}
+
+.activities {
+    display: flex;
+    margin: 20px;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.places {
+    height: 120px;
+    width: 120px;
+    border-radius: 100px;
+    size: cover;
+    margin-bottom: 10px;
+    /* is there a way to zoom in on the images 
+    inside the circles or like smoothen them out idk  */
+}
+p {
+    margin: 10px;
+}
+
+.guide {
+    margin: 30px auto;
+    display: flex;
+    background: #a8c7c9;
+    align-items: center;
+    padding: 20px 10px;
+    max-width: 380px;
+    border-radius: 10px;
+    border-bottom: 6px solid #2c3e5b;
+}
+
+.guide-pic {
+    height: 200px;
+    width: 200px;
+    border-radius: 10px;
+    /* anyway to zoom into the picture? */
+
+}
